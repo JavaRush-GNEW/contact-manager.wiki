@@ -79,7 +79,7 @@ This command-line interface manages contacts in a phonebook:
 
     `Usage: phonebook --list/-ls [-hV]`
 
-   * **Example**: `java -jar phonebook.jar -ls`
+    * **Example**: `java -jar phonebook.jar -ls`
 
 ## Tech Stack
 * **Programming Language**: Java
