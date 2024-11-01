@@ -17,63 +17,96 @@ This command-line interface manages contacts in a phonebook:
 
 ## Commands
 
-* **add, -a**: Adds a new contact to the phonebook.
-* **search, -s**: Searches for a contact by name.
-* **edit, -e**: Edits an existing contact by name.
-* **delete, -d**: Deletes a contact by name.
-* **list, -ls**: Lists all contacts.
+* **--user, -u**: Selects the active user.
+* **--add, -a**: Adds a new contact to the phonebook.
+* **--search, -s**: Searches for a contact by name.
+* **--edit, -e**: Edits an existing contact by ID.
+* **--delete, -d**: Deletes a contact by ID.
+* **--list, -ls**: Lists all contacts.
 
 **Command Details**
 
-1. **add**
+1. **user**
+
+    Selects the active user.
+
+    ```
+    Usage: phonebook --user/-u [-hV] [<name>]
+    ```
+
+   * `[<name>]`: Name to select the user.
+   * **Example**: `java -jar phonebook.jar -u alex`
+
+2. **add**
 
     Adds a new contact to the phonebook.
 
-`    Usage: phonebook add [-h] -n=<name> -e[=<emails> [<emails>]]... -p[=<phones> [<phones>]]...`
+    ```
+    Usage: phonebook --add/-a [-hV] -n=<name> -e[=<emails> [<emails> [<emails>]]] -p[=<phones> [<phones> [<phones>]]]
+    ```
 
-   * **-n, --name**: Contact name.
-   * **-e, --email**: Email addresses (multiple addresses are supported).
-   * **-p, --phone**: Phone numbers (multiple numbers are supported).
-   * **Example**: phonebook add -n "John Snow" -p 123456789 22233333 -e 123@qq.ua 234@qq.ua
+   * **-n, --name**: Name of the contact.
+   * **-e, --email**: Email addresses (can include multiple addresses).
+   * **-p, --phone**: Phone numbers (can include multiple numbers).
+   * **Example**: `java -jar phonebook.jar -a -n "John Snow" -p 123456789 22233333 -e 123@qq.ua 234@qq.ua`
 
-2. **search**
+3. **search**
 
     Searches for a contact by name.
 
-    `Usage: phonebook search [-h] [<name>]`
+    ```
+    Usage: phonebook --search/-s [-hV] [<name>]
+    ```
 
-*  `[<name>]`: Name to search for.
-*  **Example**: phonebook -s John
+   * `[<name>]`: Name to search for.
+   * **Example**: `java -jar phonebook.jar -s Chris`
 
-3. **edit**
+4. **edit**
 
-Allows editing an existing contact by name.
-Note: Consider if a separate command is required or if add could overwrite existing entries.
+   Edits a contact by ID.
 
-4. **delete**
+    ```
+    Usage: phonebook --edit/-e [-hV] [<id>]
+    ```
 
-Deletes a contact by name.
+   * `[<id>]`: ID of the contact to edit.
+   * **Example**: `java -jar phonebook.jar -e 2222`
 
-`Usage: phonebook delete [-h] -n=<name>`
+5. **delete**
 
-* **-n, --name**: Name to delete.
-* **Example**: phonebook -d "John Snow"
+   Deletes a contact by ID.
 
-5. **list**
+    ```
+    Usage: phonebook --delete/-d [-hV] [<id>]
+    ```
 
-Displays all contacts.
+   * `[<id>]`: ID of the contact to delete.
+   * **Example**: `java -jar phonebook.jar -d 12341 12342`
 
-`Usage: phonebook list [-h]`
+6. **list**
 
-1. **Example**: phonebook -ls
+   Lists all contacts.
+
+    ```
+    Usage: phonebook --list/-ls [-hV]
+    ```
+
+   * **Example**: `java -jar phonebook.jar -ls`
 
 ## Tech Stack
-* **Programming Language**: [Language used, Java]
+* **Programming Language**: Java
 * **Frameworks**: [Any frameworks used, e.g., Spring Boot if Java]
 * **Dependencies**: [Libraries or packages required for the CLI, e.g.]
 * **Database**: [e.g., SQLite, if any]
 * **Build Tools**: [e.g., Maven, etc.]
 
 ## Authors
-* **Primary Author**: [Your Name or Team Name]
-* **Contributors**: [List any contributors]
+* **Main Author**: JavaRush GNEW
+* **Contributors**:
+    - **BevzyukIvan13** - [BevzyukIvan](https://github.com/BevzyukIvan13)
+    - **Denys Burduzhan** - [DenysBurduzhan](https://github.com/DenysBurduzhan)
+    - **Evgenii** - [DevEvge](https://github.com/DevEvge)
+    - **Sergiy Kachan** - [dRaider-bitrek](https://github.com/dRaider-bitrek)
+    - **hrsweetlana** - [hrsweetlana](https://github.com/hrsweetlana)
+    - **oleksandr-jr** - [oleksandr-jr](https://github.com/oleksandr-jr)
+    - **Antonina Z** - [tojnya](https://github.com/tojnya)
