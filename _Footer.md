@@ -83,10 +83,10 @@ This command-line interface manages contacts in a phonebook:
 
 ## Tech Stack
 * **Programming Language**: Java
-* **Frameworks**: [Any frameworks used, e.g., Spring Boot if Java]
-* **Dependencies**: [Libraries or packages required for the CLI, e.g.]
-* **Database**: [e.g., SQLite, if any]
-* **Build Tools**: [e.g., Maven, etc.]
+* **Frameworks**: [To be determined]
+* **Dependencies**: [To be determined]
+* **Database**: [To be determined]
+* **Build Tools**: [To be determined]
 
 ## Authors
 * **Main Author**: JavaRush GNEW
