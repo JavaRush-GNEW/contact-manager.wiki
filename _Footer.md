@@ -30,7 +30,7 @@ This command-line interface manages contacts in a phonebook:
 
     Selects the active user.
 
-    `Usage: phonebook --user/-u [-hV] [<name>]
+    `Usage: phonebook --user/-u [-hV] [<name>]`
 
    * `[<name>]`: Name to select the user.
    * **Example**: `java -jar phonebook.jar -u alex`
@@ -39,7 +39,7 @@ This command-line interface manages contacts in a phonebook:
 
     Adds a new contact to the phonebook.
 
-    `Usage: phonebook --add/-a [-hV] -n=<name> -e[=<emails> [<emails> [<emails>]]] -p[=<phones> [<phones> [<phones>]]]
+    `Usage: phonebook --add/-a [-hV] -n=<name> -e[=<emails> [<emails> [<emails>]]] -p[=<phones> [<phones> [<phones>]]]`
 
    * **-n, --name**: Name of the contact.
    * **-e, --email**: Email addresses (can include multiple addresses).
@@ -50,7 +50,7 @@ This command-line interface manages contacts in a phonebook:
 
     Searches for a contact by name.
 
-    `Usage: phonebook --search/-s [-hV] [<name>]
+    `Usage: phonebook --search/-s [-hV] [<name>]`
 
    * `[<name>]`: Name to search for.
    * **Example**: `java -jar phonebook.jar -s Chris`
@@ -59,7 +59,7 @@ This command-line interface manages contacts in a phonebook:
 
    Edits a contact by ID.
 
-    `Usage: phonebook --edit/-e [-hV] [<id>]
+    `Usage: phonebook --edit/-e [-hV] [<id>]`
 
    * `[<id>]`: ID of the contact to edit.
    * **Example**: `java -jar phonebook.jar -e 2222`
@@ -68,7 +68,7 @@ This command-line interface manages contacts in a phonebook:
 
    Deletes a contact by ID.
 
-    `Usage: phonebook --delete/-d [-hV] [<id>]
+    `Usage: phonebook --delete/-d [-hV] [<id>]`
 
    * `[<id>]`: ID of the contact to delete.
    * **Example**: `java -jar phonebook.jar -d 12341 12342`
@@ -77,7 +77,7 @@ This command-line interface manages contacts in a phonebook:
 
    Lists all contacts.
 
-    `Usage: phonebook --list/-ls [-hV]
+    `Usage: phonebook --list/-ls [-hV]`
 
    * **Example**: `java -jar phonebook.jar -ls`
 
