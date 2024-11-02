@@ -64,7 +64,6 @@ This command-line interface manages contacts in a phonebook:
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 6728       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
 | 9578       | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
-
 ```
 4. **edit**
 
@@ -88,21 +87,18 @@ This command-line interface manages contacts in a phonebook:
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
 ``` 
-``` 
 Телефонна книга - виберiть команду:
 1. Редагувати iм'я
 2. Редагувати телефони
 3. Редагувати email
 4. Вийти
 Ваш вибiр: > 1
-``` 
 1. Введiть нове iм'я: `> Jeremy Smit`
 ``` 
 Контакт оновлено:
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 2222       | Jeremy Smit          | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
 ```
-
 5. **delete**
 
    Deletes a contact by ID.
