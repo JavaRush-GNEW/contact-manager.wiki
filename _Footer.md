@@ -130,8 +130,16 @@ This command-line interface manages contacts in a phonebook:
 
     `Usage: phonebook --list/-ls [-hV]`
 
-    * **Example**: `java -jar phonebook.jar -ls`
+    * **Example**:
 
+`> java -jar phonebook.jar -ls`
+```
+| ID         | FULL NAME            | PHONE                          | EMAIL                                        |
+| 5072       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
+| 335        | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
+| 3790       | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        |
+| 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
+```
 ## Tech Stack
 * **Programming Language**: Java
 * **Frameworks**: [To be determined]
