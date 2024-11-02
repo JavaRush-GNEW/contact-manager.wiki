@@ -59,12 +59,12 @@ This command-line interface manages contacts in a phonebook:
    * `[<name>]`: Name to search for.
    * **Example**:
 
-`>java -jar phonebook.jar -s Chris`
-```
-| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
-| 6728       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
-| 9578       | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
-```
+   `>java -jar phonebook.jar -s Chris`
+   ```
+   | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
+   | 6728       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
+   | 9578       | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
+   ```
 4. ## **edit**
 
    Edits a contact by ID.
@@ -74,31 +74,31 @@ This command-line interface manages contacts in a phonebook:
    * `[<id>]`: ID of the contact to edit.
    * **Example**:
 
-`> java -jar phonebook.jar -ls`
-``` 
-| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
-| 5072       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
-| 335        | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
-| 3790       | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        |
-| 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
-``` 
-`> java -jar phonebook.jar -e 2222`
-``` 
-| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
-| 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
-``` 
-Phone book - select the command:
-1. Edit name
-2. Edit phones
-3. Edit email
-4. Exit
-Your choice: > 1
-1. Enter a new name: `> Jeremy Smit`
-``` 
-Contact updated:
-| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
-| 2222       | Jeremy Smit          | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
-```
+   `> java -jar phonebook.jar -ls`
+   ``` 
+   | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
+   | 5072       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
+   | 335        | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
+   | 3790       | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        |
+   | 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
+   ``` 
+   `> java -jar phonebook.jar -e 2222`
+   ``` 
+   | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
+   | 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
+   ``` 
+   Phone book - select the command:
+   1. Edit name
+   2. Edit phones
+   3. Edit email
+   4. Exit
+   Your choice: > 1
+   1. Enter a new name: `> Jeremy Smit`
+   ``` 
+   Contact updated:
+   | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
+   | 2222       | Jeremy Smit          | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
+   ```
 5. ## **delete**
 
    Deletes a contact by ID.
@@ -108,21 +108,21 @@ Contact updated:
    * `[<id>]`: ID of the contact to delete.
    * **Example**:
 
-`>java -jar phonebook.jar -ls`
-```
-| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
-| 12340      | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              | 
-| 12341      | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              | 
-| 12342      | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        | 
-| 12343      | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com    
-```
-`>java -jar phonebook.jar -d 12341 12342`
-```
-Contact deleted: 
-| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
-| 12340      | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              | 
-| 12343      | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com 
-```
+   `>java -jar phonebook.jar -ls`
+   ```
+   | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
+   | 12340      | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              | 
+   | 12341      | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              | 
+   | 12342      | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        | 
+   | 12343      | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com    
+   ```
+   `>java -jar phonebook.jar -d 12341 12342`
+   ```
+   Contact deleted: 
+   | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
+   | 12340      | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              | 
+   | 12343      | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com 
+   ```
 
 6. ## **list**
 
@@ -132,14 +132,14 @@ Contact deleted:
 
     * **Example**:
 
-`> java -jar phonebook.jar -ls`
-```
-| ID         | FULL NAME            | PHONE                          | EMAIL                                        |
-| 5072       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
-| 335        | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
-| 3790       | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        |
-| 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
-```
+   `> java -jar phonebook.jar -ls`
+   ```
+   | ID         | FULL NAME            | PHONE                          | EMAIL                                        |
+   | 5072       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
+   | 335        | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
+   | 3790       | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        |
+   | 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
+   ```
 ## Tech Stack
 * **Programming Language**: Java
 * **Frameworks**: [To be determined]
