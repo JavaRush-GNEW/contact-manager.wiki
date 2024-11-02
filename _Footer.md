@@ -84,9 +84,14 @@ This command-line interface manages contacts in a phonebook:
 ## Tech Stack
 * **Programming Language**: Java
 * **Frameworks**: [To be determined]
-* **Dependencies**: [To be determined]
+* **Dependencies**:
+  - [picocli](https://mvnrepository.com/artifact/info.picocli/picocli)
+  - [MapStruct](https://mvnrepository.com/artifact/org.mapstruct/mapstruct)
+  - [Lombok](https://mvnrepository.com/artifact/org.projectlombok/lombok)
+  - [Jackson Databind](https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind)
+* **Database**: To be determined
 * **Database**: [To be determined]
-* **Build Tools**: [To be determined]
+* **Build Tools**: IntelliJ IDEA, Maven
 
 ## Authors
 * **Main Author**: JavaRush GNEW
