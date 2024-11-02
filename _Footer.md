@@ -35,7 +35,7 @@ This command-line interface manages contacts in a phonebook:
    * `[<name>]`: Name to select the user.
    * **Example**:
 
-   >java -jar phonebook.jar -u alex
+   `>java -jar phonebook.jar -u alex`
 
    You have selected a user: alex
 
@@ -58,9 +58,9 @@ This command-line interface manages contacts in a phonebook:
 
    * `[<name>]`: Name to search for.
    * **Example**:
-
->java -jar phonebook.jar -s Chris
 ```
+`>java -jar phonebook.jar -s Chris`
+
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 6728       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
 | 9578       | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
@@ -75,7 +75,7 @@ This command-line interface manages contacts in a phonebook:
    * `[<id>]`: ID of the contact to edit.
    * **Example**:
 ``` 
-> java -jar phonebook.jar -ls
+`> java -jar phonebook.jar -ls`
 
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 5072       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
@@ -83,7 +83,7 @@ This command-line interface manages contacts in a phonebook:
 | 3790       | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        |
 | 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
 
-> java -jar phonebook.jar -e 2222
+`> java -jar phonebook.jar -e 2222`
 
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
@@ -95,7 +95,7 @@ This command-line interface manages contacts in a phonebook:
 4. Вийти
 Ваш вибiр: > 1
 
-1. Введiть нове iм'я: > Jeremy Smit
+1. Введiть нове iм'я: `> Jeremy Smit`
 
 Контакт оновлено:
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
