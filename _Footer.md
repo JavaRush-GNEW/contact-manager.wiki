@@ -33,7 +33,13 @@ This command-line interface manages contacts in a phonebook:
     `Usage: phonebook --user/-u [-hV] [<name>]`
 
    * `[<name>]`: Name to select the user.
-   * **Example**: `java -jar phonebook.jar -u alex`
+   * **Example**:
+   ```
+   >java -jar phonebook.jar -u alex
+
+   Ви обрали користувача: alex
+
+   ```
 
 2. **add**
 
