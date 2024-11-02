@@ -65,7 +65,7 @@ This command-line interface manages contacts in a phonebook:
 | 6728       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
 | 9578       | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
 ```
-4. **edit**
+4. ## **edit**
 
    Edits a contact by ID.
 
@@ -99,7 +99,7 @@ Contact updated:
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 2222       | Jeremy Smit          | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
 ```
-5. **delete**
+5. ## **delete**
 
    Deletes a contact by ID.
 
@@ -124,7 +124,7 @@ Contact deleted:
 | 12343      | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com 
 ```
 
-6. **list**
+6. ## **list**
 
    Lists all contacts.
 
