@@ -37,7 +37,7 @@ This command-line interface manages contacts in a phonebook:
 
    `>java -jar phonebook.jar -u alex`
 
-   `You have selected a user: alex`
+   You have selected a user: alex
 
 2. **add**
 
@@ -59,7 +59,7 @@ This command-line interface manages contacts in a phonebook:
    * `[<name>]`: Name to search for.
    * **Example**:
 ```
->java -jar phonebook.jar -s Chris
+`>java -jar phonebook.jar -s Chris`
 
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 6728       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
