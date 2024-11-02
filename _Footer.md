@@ -60,10 +60,9 @@ This command-line interface manages contacts in a phonebook:
    * **Example**:
    `>java -jar phonebook.jar -s Chris`
 
-| ID         | FULL NAME            | PHONE                          | EMAIL                                        |
+| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 6728       | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              |
 | 9578       | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              |
-
 4. **edit**
 
    Edits a contact by ID.
