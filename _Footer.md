@@ -106,7 +106,23 @@ This command-line interface manages contacts in a phonebook:
     `Usage: phonebook --delete/-d [-hV] [<id>]`
 
    * `[<id>]`: ID of the contact to delete.
-   * **Example**: `java -jar phonebook.jar -d 12341 12342`
+   * **Example**:
+
+`>java -jar phonebook.jar -ls`
+```
+| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
+| 12340      | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              | 
+| 12341      | Chris Pratt          | +380673333333, +380674444444   | chris.p@m.ua, chris.p@gmail.com              | 
+| 12342      | Scarlett Johansson   | +380675555555, +380676666666   | Scarlett.j@m.ua, Scarlett.j@gmail.com        | 
+| 12343      | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com    
+```
+`>java -jar phonebook.jar -d 12341 12342`
+```
+Контакт видалено: 
+| ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
+| 12340      | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              | 
+| 12343      | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com 
+```
 
 6. **list**
 
