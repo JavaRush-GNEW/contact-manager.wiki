@@ -26,7 +26,7 @@ This command-line interface manages contacts in a phonebook:
 
 **Command Details**
 
-1. **user**
+1. ## **user**
 
     Selects the active user.
 
@@ -39,7 +39,7 @@ This command-line interface manages contacts in a phonebook:
 
    You have selected a user: alex
 
-2. **add**
+2. ## **add**
 
     Adds a new contact to the phonebook.
 
@@ -50,7 +50,7 @@ This command-line interface manages contacts in a phonebook:
    * **-p, --phone**: Phone numbers (can include multiple numbers).
    * **Example**: `java -jar phonebook.jar -a -n "John Snow" -p 123456789 22233333 -e 123@qq.ua 234@qq.ua`
 
-3. **search**
+3. ## **search**
 
     Searches for a contact by name.
 
