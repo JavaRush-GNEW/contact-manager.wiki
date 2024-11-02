@@ -87,15 +87,15 @@ This command-line interface manages contacts in a phonebook:
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 2222       | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
 ``` 
-Телефонна книга - виберiть команду:
-1. Редагувати iм'я
-2. Редагувати телефони
-3. Редагувати email
-4. Вийти
-Ваш вибiр: > 1
-1. Введiть нове iм'я: `> Jeremy Smit`
+Phone book - select the command:
+1. Edit name
+2. Edit phones
+3. Edit email
+4. Exit
+Your choice: > 1
+1. Enter a new name: `> Jeremy Smit`
 ``` 
-Контакт оновлено:
+Contact updated:
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 2222       | Jeremy Smit          | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com            |
 ```
@@ -118,7 +118,7 @@ This command-line interface manages contacts in a phonebook:
 ```
 `>java -jar phonebook.jar -d 12341 12342`
 ```
-Контакт видалено: 
+Contact deleted: 
 | ID         | FULL NAME            | PHONE                          | EMAIL                                        | 
 | 12340      | Chris Hemsworth      | +380671111111, +380672222222   | chris.h@m.ua, chris.h@gmail.com              | 
 | 12343      | Jeremy Renner        | +380677777777, +380678888888   | Jeremy.r@m.ua, Jeremy.r@gmail.com 
