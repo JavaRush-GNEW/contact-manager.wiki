@@ -37,7 +37,7 @@ This command-line interface manages contacts in a phonebook:
 
    `>java -jar phonebook.jar -u alex`
 
-   `Ви обрали користувача: alex`
+   `You have selected a user: alex`
 
 2. **add**
 
