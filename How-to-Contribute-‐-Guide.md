@@ -117,7 +117,7 @@ In the _Current Sprint_, you will be tracking tasks that are:
 * Also to Code style: The project uses Googled Java Format. Before pushing changes, always format your file in IntelliJ IDEA through _Maven -> contact-manager -> Lifecycle -> verify_. This will format your code and run build tests on it in one click.
 
 ## Links:
-All links to project repositories and tutorials from this guide are collected here for your concenience:
+All links to project repositories and tutorials from this guide are collected here for your convenience:
 - [Contact Manager](https://github.com/JavaRush-GNEW/contact-manager)
 - [Contact Manager Board](https://github.com/orgs/JavaRush-GNEW/projects/4/views/1)
 - [Step-by-Step Guide: Cloning a Git Project in IntelliJ IDEA 2023](https://www.youtube.com/watch?v=ILSQeAOK0gs)
