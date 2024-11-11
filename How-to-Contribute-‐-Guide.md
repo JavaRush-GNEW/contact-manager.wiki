@@ -33,6 +33,8 @@ The first thing you need to do is make a clone of the project to your local IDE.
 > Note: Before working on the project, always remember to Update it. In IntelliJ IDEA select _Git -> Update Project..._
 > You can also do it with the Ctrl+T shortcut.
 
+YouTube tutorial for this step: [Step-by-Step Guide: Cloning a Git Project in IntelliJ IDEA 2023](https://www.youtube.com/watch?v=ILSQeAOK0gs)
+
 ## 2. Install necessary plugins
 
 Here are links to all plugins you need to install before working on project:
@@ -61,6 +63,8 @@ Here are links to all plugins you need to install before working on project:
 3. Write a comment briefly describing your changes
 4. Select _Commit and Push..._
 
+[YouTube: How to push Project from IntelliJ to GitHub](https://www.youtube.com/watch?v=HM6CawhRvVQ)
+
 ## 5. How to create a Pull Request
 
 1. On GitHub, open the project.
@@ -70,6 +74,8 @@ Here are links to all plugins you need to install before working on project:
 > Note: Make sure your PR is included in your ticket.
 
 [GitHub’s guide on creating a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)
+
+[YouTube: How to create a pull request in 4 min](https://www.youtube.com/watch?v=nCKdihvneS0)
 
 ## 6. Manage issue status
 
@@ -109,3 +115,15 @@ In the _Current Sprint_, you will be tracking tasks that are:
 * If you haven't contributed to GitHub projects yet, consider assigning yourself to tasks that have the _good first issue_ label. Usually, they are small and easy tasks to get started with the project smoothly.
 * Code style: before pushing changes, use Ctrl+Alt+L to auto-format your files.
 * Also to Code style: The project uses Googled Java Format. Before pushing changes, always format your file in IntelliJ IDEA through _Maven -> contact-manager -> Lifecycle -> verify_. This will format your code and run build tests on it in one click.
+
+## Links:
+All links to project repositories and tutorials from this guide are collected here for your concenience:
+- [Contact Manager](https://github.com/JavaRush-GNEW/contact-manager)
+- [Contact Manager Board](https://github.com/orgs/JavaRush-GNEW/projects/4/views/1)
+- [Step-by-Step Guide: Cloning a Git Project in IntelliJ IDEA 2023](https://www.youtube.com/watch?v=ILSQeAOK0gs)
+- [Codacy plugin](https://plugins.jetbrains.com/plugin/23924-codacy)
+- [Lombok plugin](https://plugins.jetbrains.com/plugin/6317-lombok)
+- [Google Java Format plugin](https://plugins.jetbrains.com/plugin/8527-google-java-format)
+- [YouTube: How to push Project from IntelliJ to GitHub](https://www.youtube.com/watch?v=HM6CawhRvVQ)
+- [GitHub’s guide on creating a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)
+- [YouTube: How to create a pull request in 4 min](https://www.youtube.com/watch?v=nCKdihvneS0)
