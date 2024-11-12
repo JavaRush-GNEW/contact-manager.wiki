@@ -14,6 +14,7 @@ This is a **step-by-step guide** to help you with the contribution process **fro
 * How to create new issues
 * How to review others’ contributions
 
+---
 ## What you need to know to start contributing
 
 Apart from the repository of the [Contact Manager](https://github.com/JavaRush-GNEW/contact-manager) project, there is the [Contact Manager Board](https://github.com/orgs/JavaRush-GNEW/projects/4/views/1) project.
@@ -22,6 +23,7 @@ This board is used as a tool to conveniently display all tasks.
 
 Always open the _Current Sprint_ view to see all issues (tickets) of the current fortnight.
 
+---
 ## 1. Clone the project
 
 The first thing you need to do is make a clone of the project to your local IDE.
@@ -35,6 +37,7 @@ The first thing you need to do is make a clone of the project to your local IDE.
 
 YouTube tutorial for this step: [Step-by-Step Guide: Cloning a Git Project in IntelliJ IDEA 2023](https://www.youtube.com/watch?v=ILSQeAOK0gs)
 
+---
 ## 2. Install necessary plugins
 
 Here are links to all plugins you need to install before working on project:
@@ -44,6 +47,7 @@ Here are links to all plugins you need to install before working on project:
 
 > Note: These plugins are already included as dependencies in the pom.xml file of the project. You just need to install them on your computer.
 
+---
 ## 3. How to work on tickets
 
 1. Go to the Current Sprint in the [Contact Manager Board](https://github.com/orgs/JavaRush-GNEW/projects/4/views/1)
@@ -56,6 +60,7 @@ Here are links to all plugins you need to install before working on project:
 7. Resolve the issue according to its description and AC (acceptance criteria).
 > Note: Once you've finished working on an issue, use the AC as a checklist to make sure your work meet the requirements.
 
+---
 ## 4. How to commit changes
 
 1. In the IDE, select _Git -> Commit..._
@@ -65,6 +70,7 @@ Here are links to all plugins you need to install before working on project:
 
 [YouTube: How to push Project from IntelliJ to GitHub](https://www.youtube.com/watch?v=HM6CawhRvVQ)
 
+---
 ## 5. How to create a Pull Request
 
 1. On GitHub, open the project.
@@ -77,6 +83,7 @@ Here are links to all plugins you need to install before working on project:
 
 [YouTube: How to create a pull request in 4 min](https://www.youtube.com/watch?v=nCKdihvneS0)
 
+---
 ## 6. Manage issue status
 
 Your ticket needs to be reviewed by at least 1 person before your PR is merged in the main branch. Therefore, when making a PR, assign reviewers.
@@ -97,6 +104,7 @@ In the _Current Sprint_, you will be tracking tasks that are:
 
 > Note: Each ticket goes through every state alternately.
 
+---
 ## 7. How to create new tickets
 
 1. In Github, open [Contact Manager Board](https://github.com/orgs/JavaRush-GNEW/projects/4/views/1).
@@ -116,17 +124,32 @@ In the _Current Sprint_, you will be tracking tasks that are:
 
 Additional info on tickets: [gwu-libraries.github.io - Tickets in Github](https://gwu-libraries.github.io/Tickets.html).
 
+---
 ## 8. How to make a review
 
 1. Choose an issue from _Ready for Review_.
-2. Assign yourself to the issue.
-3. Drag it to the _In Review_ column.
+2. Drag it to the _In Review_ column.
+3. Open it and assign yourself.
 4. Click on the pull request to start the review
 > Note: PR should be attached to the issue. If it is not, you can navigate to the Pull Requests tab to find it.
-5. Review the Code Changes: Scroll down to the “Files changed” tab to see the code differences.
+5. Review the Code Changes in the _Files changed_ tab.
 6. Add feedback (optional). You can leave comments on specific lines if needed.
-7. Approve or Request Changes: When done, click “Review changes” and choose either “Approve,” “Request changes,” or “Comment.”
-8. Submit the Review: Click “Submit review” to complete the review process.
+7. When done, click _Review changes_ and choose either “Approve,” “Request changes,” or “Comment.”
+8. Click _Submit Review_ to complete the review process.
+9. Merge the PR into main.
+
+---
+## 9. How to merge a Pull Request into the main branch
+
+Pull Requests are usually merged into the main branch after the review.
+
+1. Click the _Merge pull request_ button near the bottom of the page.
+2. Choose a merge method (typically _Create a merge commit_ for a standard merge).
+3. Add an optional commit message, if needed.
+4. Click _Confirm merge_ to finalize.
+5. Delete the Branch (optional)
+
+The tickets, that this PR is attached to, should now automatically be closed and can be found in the _Done_ column.
 
 ---
 ## Additional tips:
