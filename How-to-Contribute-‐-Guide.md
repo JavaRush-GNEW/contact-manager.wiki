@@ -110,7 +110,7 @@ In the _Current Sprint_, you will be tracking tasks that are:
 1. In Github, open [Contact Manager Board](https://github.com/orgs/JavaRush-GNEW/projects/4/views/1).
 2. Go to Backlog.
 > Note : Backlog in GitHub is a collection of tasks or issues that are identified but not yet prioritized for immediate action. It serves as a holding area for ideas, feature requests, bug reports, or other tasks that the team may want to address in the future.
-3. Add a new item by pressing on _+_.
+3. Add a new item by pressing on _+_ and click _Create new issue_.
 4. Select the type of issue (e.g. _Gub report_, _Change Request_, _Feature Request_).
 5. Describe thoroughly the changes you want to see in the project.
 6. Add one or more acceptance criteria.
