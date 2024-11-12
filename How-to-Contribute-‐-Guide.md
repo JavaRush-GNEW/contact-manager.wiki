@@ -97,7 +97,26 @@ In the _Current Sprint_, you will be tracking tasks that are:
 
 > Note: Each ticket goes through every state alternately.
 
-## 7. How to make a review
+## 7. How to create new tickets
+
+1. In Github, open [Contact Manager Board](https://github.com/orgs/JavaRush-GNEW/projects/4/views/1).
+2. Go to Backlog.
+> Note : Backlog in GitHub is a collection of tasks or issues that are identified but not yet prioritized for immediate action. It serves as a holding area for ideas, feature requests, bug reports, or other tasks that the team may want to address in the future.
+3. Add a new item by pressing on _+_.
+4. Select the type of issue (e.g. _Gub report_, _Change Request_, _Feature Request_).
+5. Describe thoroughly the changes you want to see in the project.
+6. Add one or more acceptance criteria.
+7. Optionally add:
+- labels (e.g. _good first issue_, _enhancement_, _code_ etc.),
+- asignees (or leave blank),
+- size (_S_, _M_, _L_),
+- a milestone,
+- estimation (e.g. in hours),
+- priority (from _P0_ to _P4_).
+
+Additional info on tickets: [gwu-libraries.github.io - Tickets in Github](https://gwu-libraries.github.io/Tickets.html).
+
+## 8. How to make a review
 
 1. Choose an issue from _Ready for Review_.
 2. Assign yourself to the issue.
@@ -127,3 +146,4 @@ All links to project repositories and tutorials from this guide are collected he
 - [YouTube: How to push Project from IntelliJ to GitHub](https://www.youtube.com/watch?v=HM6CawhRvVQ)
 - [GitHub’s guide on creating a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)
 - [YouTube: How to create a pull request in 4 min](https://www.youtube.com/watch?v=nCKdihvneS0)
+- [gwu-libraries.github.io - Tickets in Github](https://gwu-libraries.github.io/Tickets.html)
