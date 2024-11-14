@@ -31,7 +31,7 @@ The first thing you need to do is make a clone of the project to your local IDE.
 2. In IntelliJ IDEA select: _File -> New -> Project from Version Control..._
 3. Insert the project URL
 4. Press _Clone_
-5. Generate GH token and login using this token.
+5. Generate GH token and login using this token. (Very important!)
 
 > Note: Before working on the project, always remember to Update it. In IntelliJ IDEA select _Git -> Update Project..._
 > You can also do it with the Ctrl+T shortcut.
