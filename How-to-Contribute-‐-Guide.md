@@ -31,11 +31,15 @@ The first thing you need to do is make a clone of the project to your local IDE.
 2. In IntelliJ IDEA select: _File -> New -> Project from Version Control..._
 3. Insert the project URL
 4. Press _Clone_
+5. Generate GH token and login using this token.
 
 > Note: Before working on the project, always remember to Update it. In IntelliJ IDEA select _Git -> Update Project..._
 > You can also do it with the Ctrl+T shortcut.
 
-YouTube tutorial for this step: [Step-by-Step Guide: Cloning a Git Project in IntelliJ IDEA 2023](https://www.youtube.com/watch?v=ILSQeAOK0gs)
+Video tutorials: 
+* [Cloning a repo and generating a token](https://www.loom.com/share/01e42a71d47c4a3fa48b9d44b3a57975?sid=94842327-39ef-442f-8c3f-5856f9bdbb26)
+* [Step-by-Step Guide: Cloning a Git Project in IntelliJ IDEA 2023](https://www.youtube.com/watch?v=ILSQeAOK0gs)
+
 
 ---
 ## 2. Install necessary plugins
